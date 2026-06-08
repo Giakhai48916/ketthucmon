@@ -179,7 +179,6 @@ Họ và tên: Trần Gia Khải
 Mã số sinh viên: 110124081
 Lớp:DA24TTA
 Tên đề tài:thiết kế website bán vật phẩm
-Liên kết GitHub repository:
-Liên kết GitHub Pages:
-```
+Liên kết GitHub repository:https://github.com/Giakhai48916/ketthucmon
+Liên kết GitHub Pages:https://giakhai48916.github.io/ketthucmon/
 "# ketthucmon" 
