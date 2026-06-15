@@ -15,3 +15,39 @@ button{
 th,tr{
 	vertical-align: top;
 }
+header{
+    text-align:center;
+    padding:20px 0;
+}
+
+header h1{
+    color:#333;
+    margin-bottom:20px;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.menu a{
+    text-decoration:none;
+    background:#6c5ce7;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:#4834d4;
+    transform:translateY(-3px);
+}
+
+.active{
+    background:#00b894 !important;
+}

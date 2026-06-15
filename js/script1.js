@@ -4,36 +4,57 @@ const sanpham = [
     {id: 3,name: "elytra",gia: "32 diamond",img: "../assets/Elytra.jpg",chitiet: "giúp người chơi bay"},
     {id: 4,name: "mace enchanted",gia: "67 diamond",img: "../assets/mace.gif",chitiet: "sát thương theo độ cao của người chơi"},
     {id: 5,name: "light",gia: "67 iron",img: "../assets/End Rod.jpg",chitiet: "toy"},
+    {id: 6,name: "netherite sword",gia: "50 diamond",img: "../assets/netherite-sword.gif",chitiet: "thanh kiếm mạnh nhất trong Minecraft"},
+    {id: 7,name: "trident",gia: "40 diamond",img: "../assets/trident.gif",chitiet: "vũ khí có thể ném và quay trở lại người chơi"},
+    {id: 8,name: "beacon",gia: "80 diamond",img: "../assets/beacon.jpg",chitiet: "cung cấp hiệu ứng hỗ trợ trong phạm vi hoạt động"},
 ];
+
 function inanh(){
+
+    // Nếu đã có danh sách sản phẩm thì xóa đi
+    const cu = document.querySelector(".container");
+
+    if(cu){
+        cu.remove();
+    }
+
     const myDiv = document.createElement("div");
     myDiv.setAttribute("class","container");
+
     for(let i = 0; i < sanpham.length; i++)
     {
         const d = document.createElement("div");
         d.setAttribute("class","card");
+
         const img = document.createElement("img");
         img.src = sanpham[i].img;
         img.setAttribute("class","img");
         d.appendChild(img);
+
         const p = document.createElement("p");
-        p.innerHTML = `${sanpham[i].id}. ${sanpham[i].name} <br> giá: ${sanpham[i].gia}`;
+        p.innerHTML = `
+            ${sanpham[i].id}. ${sanpham[i].name}
+            <br>
+            Giá: ${sanpham[i].gia}
+        `;
         d.appendChild(p);
+
         const button = document.createElement("button");
         button.innerText = "Mua";
-        button.onclick = function()
-        {
+        button.onclick = function(){
             alert(`Bạn đã mua ${sanpham[i].name} với giá ${sanpham[i].gia}`);
         };
         d.appendChild(button);
+
         const button1 = document.createElement("button");
         button1.innerText = "Chi tiết";
-        button1.onclick = function()
-        {
-            alert(sanpham[i].chitiet);            
+        button1.onclick = function(){
+            alert(sanpham[i].chitiet);
         };
         d.appendChild(button1);
+
         myDiv.appendChild(d);
     }
+
     document.body.appendChild(myDiv);
 }
