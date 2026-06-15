@@ -4,6 +4,7 @@ body{
     background:black;
     overflow-x:hidden;
     overflow-y:auto;
+    font-family:Arial, sans-serif;
 }
 
 #galaxy-bg{
@@ -33,79 +34,17 @@ body{
     transparent 40%);
 }
 
+/* Tiêu đề */
 .title{
     text-align:center;
     color:white;
     font-size:40px;
     margin-top:40px;
     margin-bottom:40px;
-    text-shadow:0 0 10px cyan;
+    text-shadow:0 0 15px cyan;
 }
 
-.container{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:30px;
-    padding:20px 40px 60px;
-}
-
-.card{
-    width:280px;
-    background:rgba(255,255,255,0.95);
-    border-radius:15px;
-    overflow:hidden;
-    box-shadow:0 4px 15px rgba(0,0,0,0.3);
-    transition:0.3s;
-    text-align:center;
-}
-
-.card:hover{
-    transform:translateY(-10px);
-}
-
-.img{
-    width:100%;
-    height:220px;
-    object-fit:contain;
-    background:white;
-}
-
-.card h3{
-    margin:15px 0 10px;
-    color:#333;
-}
-
-.gia{
-    color:#ff6600;
-    font-size:18px;
-    font-weight:bold;
-    margin-bottom:15px;
-}
-
-.card button{
-    padding:10px 15px;
-    margin:10px 5px 15px;
-    border:none;
-    border-radius:8px;
-    cursor:pointer;
-    font-weight:bold;
-    transition:0.3s;
-}
-
-.card button:first-of-type{
-    background:#27ae60;
-    color:white;
-}
-
-.card button:last-of-type{
-    background:#3498db;
-    color:white;
-}
-
-.card button:hover{
-    opacity:0.8;
-}
+/* Menu */
 header{
     text-align:center;
     padding:30px 0;
@@ -135,4 +74,109 @@ header h1{
 .menu a:hover{
     background:#3498db;
     transform:translateY(-2px);
+}
+
+/* Danh sách sản phẩm */
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:20px 40px 60px;
+}
+
+/* Card sản phẩm */
+.card{
+    width:280px;
+    background:#1e1e2f;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,255,255,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(0,255,255,0.5);
+}
+
+/* Ảnh sản phẩm */
+.img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:#2a2a40;
+    padding:15px;
+}
+
+/* Thông tin sản phẩm */
+.card p{
+    margin:0;
+    padding:15px;
+    background:#23233a;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    line-height:1.8;
+}
+
+/* Nút */
+.card button{
+    padding:10px 15px;
+    margin:15px 5px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* Nút mua */
+.card button:first-of-type{
+    background:#27ae60;
+    color:white;
+}
+
+/* Nút chi tiết */
+.card button:last-of-type{
+    background:#8e44ad;
+    color:white;
+}
+
+.card button:hover{
+    transform:scale(1.05);
+    opacity:0.9;
+}
+
+/* Responsive */
+@media screen and (max-width:768px){
+
+    .title{
+        font-size:28px;
+        padding:0 10px;
+    }
+
+    .menu{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .menu a{
+        width:200px;
+        text-align:center;
+    }
+
+    .container{
+        padding:20px;
+    }
+
+    .card{
+        width:90%;
+        max-width:320px;
+    }
+
+    .img{
+        height:200px;
+    }
 }
